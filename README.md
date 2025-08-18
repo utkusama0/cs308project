@@ -177,24 +177,3 @@ MAIL_PASS=...
 ```
 
 Load these in `db.py` / `mailing_service.py` or via `dependencies.py`. :contentReference[oaicite:15]{index=15}
-
----
-
-## 🧭 Roadmap (suggested)
-
-- [ ] Add OpenAPI docs (`/docs`) & a minimal `requirements.txt`  
-- [ ] Dockerize backend + DB  
-- [ ] CI for tests (`pytest`)  
-- [ ] Seed script for demo data (e.g., `realistic_products_with_images*.csv`) :contentReference[oaicite:16]{index=16}
-
----
-
-## 📄 License
-
-Add a LICENSE (MIT recommended for coursework unless your university requires otherwise).
-
----
-
-## 👥 Contributors
-
-See the contributors graph in GitHub Insights. :contentReference[oaicite:17]{index=17}
